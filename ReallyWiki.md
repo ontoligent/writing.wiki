@@ -1,0 +1,1 @@
+This is a page created by using double brackets.
