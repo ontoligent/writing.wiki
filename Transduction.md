@@ -1,5 +1,9 @@
 Topics
-* Causality and the flow of information
-* Memory
-* Mimesis
-* Mapping
+* Basic ideas
+    * Causality and the flow of information
+    * The physics of information
+    * Matter and Memory
+* Processes
+    * Mimesis
+    * Mapping
+    * Lumping
