@@ -9,5 +9,9 @@ Topics
 * History
     * Information Theory
     * The Internet
-* The Datasphere
+    * Rhizomic world maps emerging (Baran, Nelson, Whole Earth Catalog)
 * Social Movements
+    * Email
+    * BBSes and The WELL
+    * Listservs and newsgroups
+* The Datasphere
